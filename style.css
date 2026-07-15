@@ -1,0 +1,22 @@
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 10vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    height: 52px;
+    color: #1F2937;  
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
